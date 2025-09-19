@@ -1,0 +1,70 @@
+/* Gradient Title */
+.gradient-text {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Base navbar link styling */
+.nav-link-custom {
+  color: white !important;
+  transition: color 0.3s;
+}
+
+.nav-link-custom:hover {
+  color: yellow !important; /* or use red instead */
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  border: none;
+  border-radius: 0;
+  background-color: black;
+  padding: 0;
+}
+
+.dropdown-item {
+  color: white !important;
+  padding: 10px 16px;
+}
+
+.dropdown-item:hover {
+  /* background-color: #1a1a1a; */
+  color: black !important;
+}
+
+/* Dropdown behavior */
+.hover-dropdown .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+}
+
+.hover-dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.click-dropdown .dropdown-menu {
+  display: block;
+  position: static;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* Remove button radius */
+.no-radius {
+  border-radius: 0 !important;
+}
+
+/* Responsive tweaks */
+@media (max-width: 991px) {
+  .hover-dropdown .dropdown-menu {
+    display: none !important;
+  }
+
+  .custom-dropdown {
+    width: 100%;
+  }
+}
